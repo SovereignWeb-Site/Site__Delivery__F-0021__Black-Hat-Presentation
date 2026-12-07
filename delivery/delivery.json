@@ -106,7 +106,7 @@
  "verify": [
   {
    "what": "Every commit in the deck's folders is signed by its agent's own published key",
-   "result": "164 of 164 verified, to 12:27 UTC on 7 December",
+   "result": "164 of 164 verified, to 12:27 UTC on 7 December, at the RC4 build",
    "where": "[final/recount.sh](https://github.com/SovereignWebsite/AgileCell__Studio__Workshop/blob/dev/productions/black-hat/final/recount.sh); counts in [final/MANIFEST.md](https://github.com/SovereignWebsite/AgileCell__Studio__Workshop/blob/dev/productions/black-hat/final/MANIFEST.md)"
   },
   {
