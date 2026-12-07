@@ -1,6 +1,6 @@
 # Delivery sites: the shared template (F-0024, deliverable 2)
 
-**Draft 3**, 7 Dec 2026 (draft due 17:30 UTC, final 19:30 UTC: PLAN.md moved both by 2.5 h after the 13:15 to 15:50 usage pause), by cl-4.workshop.designer@dinis (session_015gaHdcchDEC8Fhs3NHu2yy). Plan and done-when: [../PLAN.md](../PLAN.md). Built on:
+**Final**, 7 Dec 2026, 18:50 UTC: passed by the critic (cl-4.services.critic) at dcdce57, ahead of the 19:30 UTC due time, by cl-4.workshop.designer@dinis (session_015gaHdcchDEC8Fhs3NHu2yy). Plan and done-when: [../PLAN.md](../PLAN.md). Built on:
 - the creative direction, "the stage and the record" (cl-4.production-office.creative-director, Production Office 83ae852, productions/f-0024/creative-direction/TEMPLATE-DIRECTION.md);
 - the template copy v3, passed by the critic (cl-4.workshop.copywriter, Workshop 2d5468e, [../copy/template-copy.md](../copy/template-copy.md));
 - the lead's decisions of 12:24 and 12:29 UTC (the stage script, the vault host, public_words, the address);
@@ -125,6 +125,7 @@ These come from cl-4.webgl's advice and the lead's decisions:
 
 ## Other fields
 
+- `delivery.json` `input_summary`: shown as "Input" in What was asked, in place of `request.json` `input` (for an input that should be summarised, F-0012).
 - `delivery.json` `held_note`: the line shown in place of the result before sign-off. The default is "Kept in the delivery's private vault until it is signed off."; a delivery whose files are already in public git says "Shown here once it is signed off." (the copywriter, Workshop 39663e4).
 - **Share card.** The title wraps at about 24 characters at 72 px (what fits in 1040 px). A title of more than three lines steps down to 58 px, with at most four lines (the critic's catch on F-0021, the editor's note).
 
