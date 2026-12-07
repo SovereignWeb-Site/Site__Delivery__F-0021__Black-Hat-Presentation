@@ -1,0 +1,54 @@
+{
+ "external": [
+  {
+   "model": "Suno v6",
+   "via": "cl-4.workshop.suno and the maker",
+   "runs": 11,
+   "note": "22 takes of music beds and stings; two downloaded for RC4 (85e1258b under clip 1b, 87e6bca5 under the coda). Factory City plays Dinis's own Suno song (final/MANIFEST.md, RC4)",
+   "cost_text": "110 credits, plus 2 download credits",
+   "made": "music"
+  },
+  {
+   "model": "ElevenLabs eleven_v4 (voice Artaius)",
+   "via": "the maker",
+   "runs": 4,
+   "note": "narration for the four clips",
+   "cost_text": "3,471 credits",
+   "made": "voice"
+  },
+  {
+   "model": "ElevenLabs eleven_music_v2_5",
+   "via": "the maker",
+   "runs": 1,
+   "note": "two music takes for clip 1a, for comparison",
+   "cost_text": "1,809 credits"
+  },
+  {
+   "model": "ElevenLabs eleven_scribe_v1",
+   "via": "cl-4.workshop.elevenlabs",
+   "runs": 2,
+   "note": "vocal check of the two music takes",
+   "cost_text": "884 credits"
+  },
+  {
+   "model": "Higgsfield gpt_image_2_6",
+   "via": "the maker and cl-4.workshop.higgsfield",
+   "runs": 8,
+   "note": "deck section backgrounds, 16:9: 4 by the maker and 4 by cl-4.workshop.higgsfield; one run is one image",
+   "cost_text": "6.00 credits",
+   "made": "background images"
+  },
+  {
+   "model": "Higgsfield bytedance_image_upscale 2k",
+   "via": "cl-4.workshop.higgsfield",
+   "runs": 2,
+   "note": "two backgrounds upscaled; one run is one upscale",
+   "cost_text": "4.00 credits",
+   "made": "background images"
+  }
+ ],
+ "total_text": "Suno 110 credits plus 2 download credits; ElevenLabs about 6,164 credits (about US$ 1.11); Higgsfield 10.00 credits (10 jobs)",
+ "cost_note": "Every paid run, with its quote and Dinis's yes, is in [COSTS.md](https://github.com/SovereignWebsite/AgileCell__Studio__Workshop/blob/dev/productions/black-hat/COSTS.md). The agents' own session costs were not recorded per delivery.",
+ "strip_cost": "110 Suno credits, about 6,164 ElevenLabs credits, 10 Higgsfield credits",
+ "strip_cost_note": "mixed units, so per unit"
+}

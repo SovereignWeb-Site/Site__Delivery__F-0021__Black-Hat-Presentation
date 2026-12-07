@@ -1,0 +1,36 @@
+{
+ "state": "RC4 named",
+ "updated": "2026-12-07T12:42Z",
+ "history": [
+  {
+   "state": "v0.1",
+   "at": "2026-12-07T03:45Z",
+   "note": "three silent clips and a 13-slide deck"
+  },
+  {
+   "state": "v0.2",
+   "at": "2026-12-07T04:26Z",
+   "note": "four narrated clips and a 16-slide deck, sent to Dinis"
+  },
+  {
+   "state": "frozen",
+   "at": "2026-12-07T06:06Z",
+   "note": "final clips frozen (RENDERS-final.md)"
+  },
+  {
+   "state": "RC3",
+   "at": "2026-12-07T07:00Z",
+   "note": "critic passed; delivered for Dinis's review"
+  },
+  {
+   "state": "RC4",
+   "at": "2026-12-07T11:21Z",
+   "note": "a working build with Dinis's changes, 17 slides, six videos"
+  },
+  {
+   "state": "named",
+   "at": "2026-12-07T12:26Z",
+   "note": "Dinis: \"RC4\" (final/MANIFEST.md, Workshop 8f3603c; Site__Agent__Conductor ced3acf). Sign-off not yet recorded by the Factory (Site__Factory requests/F-0021/status.json)"
+  }
+ ]
+}
